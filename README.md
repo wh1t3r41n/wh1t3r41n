@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi there, I'm WH1T3_R4!N 👋</h1>
+  <p><b>Systems | Rust & C/C++ programming</b></p>
 
-<!--
-**wh1t3r41n/wh1t3r41n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <a href="https://youtube.com">
+    <img src="https://shields.io" alt="YouTube" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+- 🤍 **Language 'n' location:** I'm living in Russia! I'm only speaking on Russian Language!
+- 🦀 **Core Focus:** Building high-performance systems, compilers.
+- ⚙️ **Current Project:** Developing [**NexusLanguage**](https://github.com/NexusLanguage) — a strictly statically-typed, multi-paradigm programming language compiled directly from `*.nx` to binary files.
+- 🎥 **Content:** Sharing dev logs, coding experiments, and tech videos on my [YouTube channel](https://youtube.com).
+
+---
+
+### 🛠️ Tech Stack
+
+**Senior Level**
+![Rust](https://shields.io)
+![C](https://shields.io)
+![C++](https://shields.io)
+![Java](https://shields.io)
+
+**Junior / Exploring**
+![C#](https://shields.io)
+
+**Not Using**
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![Go](https://shields.io)
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://vercel.app" alt="GitHub Stats" height="165" />
+  <img src="https://vercel.app" alt="Top Languages" height="165" />
+</div>
