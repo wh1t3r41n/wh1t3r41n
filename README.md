@@ -13,7 +13,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🤍 **Language 'n' location:** I'm living in Russia! I'm only speaking on Russian Language!
+- 🤍 **Language 'n' location:** Based in Russia 🇷🇺 | Native Russian speaker!
 - 🦀 **Core Focus:** Building high-performance systems, compilers.
 - ⚙️ **Current Project:** Developing [**NexusLanguage**](https://github.com/NexusLanguage) — a strictly statically-typed, multi-paradigm programming language compiled directly from `*.nx` to binary files.
 - 🎥 **Content:** Sharing dev logs, coding experiments, and tech videos on my [YouTube channel](https://youtube.com).
@@ -30,6 +30,7 @@
 
 **Junior / Exploring**
 ![C#](https://shields.io)
+![Assembly](https://shields.io)
 
 **Not Using**
 ![JavaScript](https://shields.io)
