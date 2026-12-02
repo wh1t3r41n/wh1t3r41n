@@ -8,6 +8,12 @@
   <a href="https://github.com/wh1t3r41n">
     <img src="https://shields.io" alt="GitHub" />
   </a>
+  <a href="https://discord.gg/7Hp8xjvWKN">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <a href="https://twitch.tv/wh1t3_r41n">
+    <img src="https://shields.io" alt="Twitch" />
+  </a>
 </div>
 
 ---
