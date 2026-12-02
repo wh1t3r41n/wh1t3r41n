@@ -20,7 +20,7 @@
 
 ### 👨‍💻 About Me
 - 🤍 **Language 'n' location:** Based in Russia 🇷🇺 | Native Russian speaker!
-- 🦀 **Core Focus:** Building high-performance systems, compilers.
+- 💾 **Core Focus:** Building high-performance systems, compilers.
 - ⚙️ **Current Project:** Developing [**NexusLanguage**](https://github.com/wh1t3r41n/NexusLanguage) — a strictly statically-typed, multi-paradigm programming language compiled directly from `*.nx` to binary files.
 - 🎥 **Content:** Sharing dev logs, coding experiments, and tech videos on my [YouTube channel](https://www.youtube.com/@WH1T3_R41N).
 
