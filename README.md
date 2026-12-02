@@ -1,10 +1,19 @@
 <div align="center">
   <h1>Hi there, I'm WH1T3_R4!N 👋</h1>
   <p><b>Systems | Rust & C/C++ programming</b></p>
-  [![YouTube](https://shields.io)](https://youtube.com)
-  [![GitHub](https://shields.io)](https://github.com/wh1t3r41n)
-  [![Discord](https://shields.io)](https://discord.com)
-  [![Twitch](https://shields.io)](https://twitch.tv)
+
+  <a href="https://www.youtube.com/@WH1T3_R41N">
+    <img src="https://shields.io" alt="YouTube" />
+  </a>
+  <a href="https://github.com/wh1t3r41n">
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
+  <a href="https://discord.gg/7Hp8xjvWKN">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <a href="https://twitch.tv/wh1t3_r41n">
+    <img src="https://shields.io" alt="Twitch" />
+  </a>
 </div>
 
 ---
