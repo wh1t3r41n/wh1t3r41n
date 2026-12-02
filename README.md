@@ -2,10 +2,10 @@
   <h1>Hi there, I'm WH1T3_R4!N 👋</h1>
   <p><b>Systems | Rust & C/C++ programming</b></p>
 
-  <a href="https://youtube.com">
+  <a href="https://www.youtube.com/@WH1T3_R41N">
     <img src="https://shields.io" alt="YouTube" />
   </a>
-  <a href="https://github.com">
+  <a href="https://github.com/wh1t3r41n">
     <img src="https://shields.io" alt="GitHub" />
   </a>
 </div>
@@ -15,7 +15,7 @@
 ### 👨‍💻 About Me
 - 🤍 **Language 'n' location:** Based in Russia 🇷🇺 | Native Russian speaker!
 - 🦀 **Core Focus:** Building high-performance systems, compilers.
-- ⚙️ **Current Project:** Developing [**NexusLanguage**](https://github.com/NexusLanguage) — a strictly statically-typed, multi-paradigm programming language compiled directly from `*.nx` to binary files.
+- ⚙️ **Current Project:** Developing [**NexusLanguage**](https://github.com/wh1t3r41n/NexusLanguage) — a strictly statically-typed, multi-paradigm programming language compiled directly from `*.nx` to binary files.
 - 🎥 **Content:** Sharing dev logs, coding experiments, and tech videos on my [YouTube channel](https://youtube.com).
 
 ---
